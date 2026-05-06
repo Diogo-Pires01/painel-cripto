@@ -1,0 +1,218 @@
+/* CONTAINER PRINCIPAL */
+.wallet-container {
+  background-color: #181a20;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  color: #ccc;
+  gap: 1rem;
+}
+
+/* CARD DO ORÇAMENTO / SALDO */
+.budget {
+  width: 100%;
+  max-width: 40%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 1rem 1rem;
+  background-color: #1f2128;
+  border: 1px solid #2c2e36;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.budget h1 {
+  font-size: 1.3rem;
+  font-weight: 300;
+  padding: 0;
+  margin: 0.5rem 0;
+  color: #e6e6e6;
+  align-self: center;
+}
+
+.budget h2 {
+  padding: 0;
+  margin: 0;
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: #f1cb30;
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-container {
+  width: 100%;
+  max-width: 40%;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.btn-container button {
+  background-color: #1f2128;
+  color: #fff;
+  border: 1px solid #2c2e36;
+  padding: 0.7rem 2.4rem;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-container button:hover {
+  background-color: #f1cb30;
+  color: #000;
+  border: 1px solid transparent;
+  box-shadow: 0 0 12px rgba(241, 203, 48, 0.4);
+}
+
+/* HISTÓRICO */
+.history-container {
+  max-width: 90%;
+  border: 1px solid #2c2e36;
+  padding: 2rem;
+  background-color: #1f2128;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.history-container h2 {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 500;
+  align-self: center;
+}
+
+/* FILTRO */
+.filter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-container select {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  background-color: #181a20;
+  border: 1px solid #2c2e36;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+/* LISTA */
+.headers li {
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 1px solid #f1cb30;
+  padding-bottom: 0.6rem;
+}
+
+.investments-list ul {
+  border-bottom: 1px solid #2c2e36;
+  padding: 0.6rem 0;
+}
+
+.investments-list ul:first-child {
+  border: none;
+}
+
+.investments-list li {
+  min-width: 150px;
+  padding: 0.5rem 0.6rem;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 430px) {
+  .wallet-container {
+    padding: 1.5rem 0.8rem;
+    gap: 1.6rem;
+  }
+
+  .budget {
+    padding: 1rem 1rem;
+    border-radius: 14px;
+    max-width: 90%;
+  }
+
+  .budget h1 {
+    font-size: 0.95rem;
+  }
+
+  .budget h2 {
+    font-size: 1.8rem;
+  }
+
+  .btn-container {
+    gap: 1rem;
+    max-width: 90%;
+  }
+  .btn-container button {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 20px;
+    font-size: 1rem;
+  }
+
+  .history-container {
+    padding: 1rem;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 14px;
+    gap: 1rem;
+  }
+
+  .history-container h2 {
+    font-size: 1.3rem;
+  }
+
+  .filter-container {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .filter-container select {
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .investments-list {
+    width: 100%;
+    overflow-x: auto; 
+    padding-bottom: 0.5rem;
+  }
+
+  .investments-list ul {
+    display: flex;
+    min-width: 650px;
+  }
+
+  .investments-list li {
+    flex: 1;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .headers ul {
+    display: flex;
+    min-width: 650px;
+  }
+
+  .headers li {
+    flex: 1;
+    font-size: 0.85rem;
+    padding-bottom: 0.4rem;
+    white-space: nowrap;
+  }
+}
